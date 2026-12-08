@@ -3,6 +3,7 @@
 [Isola](https://github.com/ptdsx8sw6f-ux/Isola) is a free dynamic island for the MacBook notch.
 
 ```sh
+brew trust ptdsx8sw6f-ux/isola
 brew install --cask ptdsx8sw6f-ux/isola/isola
 ```
 
