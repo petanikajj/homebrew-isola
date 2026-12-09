@@ -1,11 +1,11 @@
 cask "isola" do
-  version "0.4.0"
-  sha256 "235e03e67e8036238bb73232429cc9ce6db1c514165314051021a865f779f1b8"
+  version "0.4.1"
+  sha256 "1f485b249772ea5e3f85bebc8606c2846003483e23858491bc6d7f36efd055a2"
 
-  url "https://github.com/ptdsx8sw6f-ux/Isola/releases/download/v#{version}/Isola-#{version}.zip"
+  url "https://github.com/petanikajj/Isola/releases/download/v#{version}/Isola-#{version}.zip"
   name "Isola"
   desc "Dynamic island for the MacBook notch"
-  homepage "https://github.com/ptdsx8sw6f-ux/Isola"
+  homepage "https://github.com/petanikajj/Isola"
 
   livecheck do
     url :url
