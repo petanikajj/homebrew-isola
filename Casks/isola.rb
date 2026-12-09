@@ -1,6 +1,6 @@
 cask "isola" do
-  version "0.3.0"
-  sha256 "005d3bdbed6475c97d13ed207d9fa06f6e61c12067fe0159fb0c5df3454763f5"
+  version "0.4.0"
+  sha256 "235e03e67e8036238bb73232429cc9ce6db1c514165314051021a865f779f1b8"
 
   url "https://github.com/ptdsx8sw6f-ux/Isola/releases/download/v#{version}/Isola-#{version}.zip"
   name "Isola"
@@ -13,6 +13,8 @@ cask "isola" do
   end
 
   depends_on macos: :sequoia
+
+  auto_updates true
 
   app "Isola.app"
 
