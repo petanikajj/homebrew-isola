@@ -12,9 +12,8 @@ cask "isola" do
     strategy :github_latest
   end
 
-  depends_on macos: :sequoia
-
   auto_updates true
+  depends_on macos: :sequoia
 
   app "Isola.app"
 
