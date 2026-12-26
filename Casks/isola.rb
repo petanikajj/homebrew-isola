@@ -1,6 +1,6 @@
 cask "isola" do
-  version "0.6.0"
-  sha256 "cf0da6639c147540d6560eec1a747e69f1fcfdeeb319321eb404221faa66ec2f"
+  version "0.7.0"
+  sha256 "6764d3eb5018b68fa61e5968e24dd5791d5461adc7ae7f259ad93d78bb37250b"
 
   url "https://github.com/petanikajj/Isola/releases/download/v#{version}/Isola-#{version}.zip"
   name "Isola"
